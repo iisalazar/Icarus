@@ -1,3 +1,4 @@
+import utils.session
 import argparse
 import discord
 from discord.ext import commands as discord_commands
